@@ -36,6 +36,7 @@ if (gallery) {
     swipe = event.touches.length === 1 && !event.target.closest('button, a, dialog')
       ? event.touches[0] : null;
   }, {passive:true});
+  gallery.addEventListener('touchcancel', () => { swipe = null; });
   gallery.addEventListener('touchend', event => {
     if (!swipe) return;
     const dx = event.changedTouches[0].clientX - swipe.clientX;

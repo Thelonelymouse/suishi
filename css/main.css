@@ -94,6 +94,8 @@ nav a[aria-current] { color: var(--rust); font-weight: 700; }
 .moon { --night: #0e263d; --accent: #235171; }
 .hill { --night: #331913; --accent: #8f491a; }
 .feature, .scene { position: relative; }
+/* Reserve horizontal swipes for the gallery, preserving vertical scroll and zoom. */
+#gallery .scene { touch-action: pan-y pinch-zoom; }
 .feature { color: #fffaf0; background: #0d2230; }
 .scene { background: var(--night); overflow: hidden; }
 .scene::after, .landscape { position: absolute; inset: 0; width: 100%; height: 100%; }
