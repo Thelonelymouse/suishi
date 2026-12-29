@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="选择节日插画、祝福语与落款，在本地保存横版明信片或竖版海报。">
+  <title>写张小笺 · 岁时小笺</title>
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjYyIiBoZWlnaHQ9IjYyIiByeD0iMTUiIGZpbGw9IiNhMDJhMWUiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmVmZDAiIHN0cm9rZS13aWR0aD0iMi40Ij4KICAgIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjExIi8+CiAgICA8cGF0aCBkPSJNMTIgMzlRMTggMzkgMjYgMjdMMzkgNDFNMjYgNDhRMzggNDIgNDQgMzNMNTIgNDFNMTUgNDhINDkiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTEyIDIwcTUgLTUgMTAgMGg3TTEzIDI0aDYiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iNDAiIGN5PSIyMCIgcj0iNyIgZmlsbD0iI2ZmZGY5YiIvPgo8L3N2Zz4K" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+
+  <script defer src="js/site.js"></script>
+  <script defer src="js/posters.js"></script>
+  <script defer src="js/card.js"></script>
+</head>
+<body class="card">
+  <a class="skip" href="#main">跳至正文</a>
+  <header id="top">
+    <div class="wrap bar">
+      <a href="index.html" class="brand"><img src="images/seal.svg" width="43" height="43" alt="">岁时小笺</a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="spring.html">春节</a>
+        <a href="boat.html">端午</a>
+        <a href="moon.html">中秋</a>
+        <a href="hill.html">重阳</a>
+      </nav>
+      <a href="card.html" class="mail" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5H22V19H2ZM2 6L12 13L22 6M3 18L9 11M21 18L15 11"/></svg>写张小笺</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap desk">
+      <div class="deskhead">
+        <h1>写张小笺</h1>
+        <p>给远方的人，捎去一幅节日风景。</p>
+      </div>
+      <div class="preview">
+        <canvas width="1800" height="1080" aria-label="明信片预览">请使用支持画布的浏览器。</canvas>
+        <div class="formats" role="group" aria-label="选择比例或预览">
+          <button type="button" data-size="wide" aria-pressed="true">横版明信片</button>
+          <button type="button" data-size="tall" aria-pressed="false">竖版海报</button>
+          <button type="button" id="enlarge" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15"/></svg> 看大图</button>
+        </div>
+        <div class="lightbox">
+          <dialog id="proof" aria-label="原图预览">
+            <button type="button" aria-label="关闭预览" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>
+            <figure><img src="images/seal.svg" alt="小笺成图"><figcaption>长按图片或右键另存为，即可保留原图。</figcaption></figure>
+          </dialog>
+        </div>
+      </div>
+      <div class="editor">
+        <fieldset>
+          <legend>选择节日</legend>
+          <div class="themes">
+            <button type="button" data-theme="spring" aria-pressed="false" data-wishes="新岁灯火暖，愿你常欢喜，常回家。|一窗新绿，一桌团圆。愿来年诸事顺意。|新春有花，门前有你，寻常日子也发光。" data-date="正月初一" data-seal="迎新">
+              <img src="images/springdetail.webp" alt="">春节
+            </button>
+            <button type="button" data-theme="boat" aria-pressed="false" data-wishes="粽叶裹住五月的风，愿你一夏安康。|风来一起划，浪来一起过。端午安康。|愿你走到哪里，都能尝到家乡的粽香。" data-date="五月初五" data-seal="同舟">
+              <img src="images/boatdetail.webp" alt="">端午
+            </button>
+            <button type="button" data-theme="moon" aria-pressed="true" data-wishes="今夜月色正好，愿你和想念的人早日相见。|愿月光替我走过山海，落在你的窗前。|茶盏温着，月饼留着，等你回来一起赏月。" data-date="八月十五" data-seal="团圆">
+              <img src="images/moondetail.webp" alt="">中秋
+            </button>
+            <button type="button" data-theme="hill" aria-pressed="false" data-wishes="愿你步履从容，年年都有人陪你看秋山。|菊花又开了，想陪你坐一坐，聊一聊。|愿每个相聚的日子，都有说不完的家常。" data-date="九月初九" data-seal="敬老">
+              <img src="images/hilldetail.webp" alt="">重阳
+            </button>
+          </div>
+        </fieldset>
+        <div class="labelrow">
+          <label for="words">祝福语</label>
+          <button class="rewrite" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 0 1 14-4l2 2m0-6v6h-6M20 13a8 8 0 0 1-14 4l-2-2m0 6v-6h6"/></svg>换一句</button>
+        </div>
+        <textarea id="words" rows="3" autocomplete="off" maxlength="48" placeholder="写下你的心意" required></textarea>
+        <div class="counter" aria-hidden="true"></div>
+        <label for="sign">落款 <small>选填</small></label>
+        <input id="sign" type="text" maxlength="12" placeholder="最多 12 个字" autocomplete="off">
+        <button type="button" class="primary" id="download" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2V15M6 9L12 15L18 9M3 15V21H21V15"/></svg>保存为 PNG 图片</button>
+        <output id="message" role="status">仅在本机绘制，内容不会上传。</output>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <strong>岁时小笺</strong>
+      <span>中国传统节日文化</span>
+      <a href="#top">回到页首 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4M5 11L12 4L19 11"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

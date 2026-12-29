@@ -1,0 +1,18 @@
+# Local files and browser output
+.DS_Store
+Thumbs.db
+desktop.ini
+.env*
+*.zip
+*.rar
+*.log
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.docx
+node_modules/
+.vscode/
+.idea/
+test-results/
+playwright-report/
